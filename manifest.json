@@ -8,13 +8,13 @@
   "theme_color": "#114b54",
   "icons": [
     {
-      "src": "./icon-192.png",
+      "src": "./1797441161334.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "./icon-512.png",
+      "src": "./1797441171663.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
